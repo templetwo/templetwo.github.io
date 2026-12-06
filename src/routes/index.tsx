@@ -63,7 +63,7 @@ function HomePage() {
           <p className="hero-rise hero-rise-2 mt-6 max-w-2xl text-lg leading-relaxed text-fg-soft sm:mt-8 sm:text-xl">
             Independent computational research tracing a common architecture
             of commitment across biological and computational substrates, where
-            every claim is attached to a testable prediction, an open-source
+            every claim is attached to a testable prediction, a public
             repository, and a DOI, and negative results are published alongside
             successes.
           </p>

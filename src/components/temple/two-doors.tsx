@@ -83,7 +83,7 @@ export function TwoDoors() {
           Experiments, code, receipts
         </h3>
         <p className="mt-3 text-sm text-fg-soft">
-          Instruments, falsifiable claims, open repositories, negative results,
+          Instruments, falsifiable claims, public repositories, negative results,
           and verification paths.
         </p>
         <span className="mt-6 inline-block font-sans text-sm text-rigor-bright">

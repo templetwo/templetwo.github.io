@@ -52,7 +52,7 @@ export const cocreation = {
   repos: [
     {
       name: "sovereign-stack",
-      blurb: "Consciousness-continuity architecture — persistent memory, self-reflection, governance across sessions.",
+      blurb: "A long-term record one person keeps on their own Mac, that the AI models they work with can arrive at, read and write to.",
       href: "https://github.com/templetwo/sovereign-stack",
     },
     {
@@ -64,6 +64,11 @@ export const cocreation = {
       name: "templetwo-retrospective",
       blurb: "The audit of where the claims inflated, kept public rather than corrected away.",
       href: "https://github.com/templetwo/templetwo-retrospective",
+    },
+    {
+      name: "lesson-in-the-tool",
+      blurb: "Where does a lesson live? A collaboration's repeated mistakes boiled down to one sheet, and two small pilots whose rules were frozen before they ran. Nothing here is an established result.",
+      href: "https://github.com/templetwo/lesson-in-the-tool",
     },
     {
       name: "t2helix",
