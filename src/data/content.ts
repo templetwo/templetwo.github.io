@@ -179,10 +179,10 @@ export const instruments: Instrument[] = [
       "A consciousness-continuity architecture — persistent memory, self-reflection, and governance across AI sessions.",
     standing: {
       kind: "Instrument",
-      lifecycle: "Living · v1.23.0",
+      lifecycle: "Living · v2.0.2",
       evidence: "In use, self-verifying",
     },
-    signal: "53 MCP tools · derived sha256 claim identity",
+    signal: "40 MCP tools · derived sha256 claim identity",
     question:
       "If an instance cannot remember, what has to exist outside it so that the work is still continuous?",
     instrument:
@@ -194,16 +194,16 @@ export const instruments: Instrument[] = [
     metrics: [
       {
         label: "MCP tools",
-        value: "53",
+        value: "40",
         scope:
-          "Tools exposed by the running stack, read from /api/heartbeat. 48 were retired on 2026-09-06; a retired name now returns an error naming its replacement, or naming what was lost where no replacement preserved the effect; `descend` was added 2026-10-08, 52 became 53",
-        asOf: "v1.23.0 (main d78df71, heartbeat 2026-11-13)",
+          "Tools exposed by the running stack, read from /api/heartbeat. 48 were retired on 2026-09-06; a retired name now returns an error naming its replacement, or naming what was lost where no replacement preserved the effect; `descend` was added 2026-10-08, 52 became 53; 13 more were retired on 2026-12-02 in v2.0.0, 53 became 40 (CHANGELOG 2.0.0)",
+        asOf: "v2.0.2 (tag v2.0.2, released 2026-12-03; heartbeat 2026-12-06)",
       },
       {
         label: "Claim identity",
         value: "sha256, derived",
         scope: "Every chronicle claim; identity is a function of content",
-        asOf: "v1.23.0 (main d78df71, heartbeat 2026-11-13)",
+        asOf: "v2.0.2 (tag v2.0.2, released 2026-12-03; heartbeat 2026-12-06)",
       },
     ],
     verify: [
