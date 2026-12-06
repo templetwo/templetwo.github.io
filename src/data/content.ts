@@ -179,7 +179,7 @@ export const instruments: Instrument[] = [
       "A long-term record that one person keeps, on their own Mac, that the AI models they work with can arrive at, read and write to.",
     standing: {
       kind: "Instrument",
-      lifecycle: "Living · v2.0.2",
+      lifecycle: "Living · v2.0.3",
       evidence: "In use, self-verifying",
     },
     signal: "40 MCP tools · derived sha256 claim identity",
@@ -197,13 +197,13 @@ export const instruments: Instrument[] = [
         value: "40",
         scope:
           "Tools exposed by the running stack, read from /api/heartbeat. 48 were retired on 2026-09-06; a retired name now returns an error naming its replacement, or naming what was lost where no replacement preserved the effect; `descend` was added 2026-10-08, 52 became 53; 13 more were retired on 2026-12-02 in v2.0.0, 53 became 40 (CHANGELOG 2.0.0)",
-        asOf: "v2.0.2 (tag v2.0.2, released 2026-12-03; heartbeat 2026-12-06)",
+        asOf: "v2.0.3 (tag v2.0.3, released 2026-12-06)",
       },
       {
         label: "Claim identity",
         value: "sha256, derived",
         scope: "Every chronicle claim; identity is a function of content",
-        asOf: "v2.0.2 (tag v2.0.2, released 2026-12-03; heartbeat 2026-12-06)",
+        asOf: "v2.0.3 (tag v2.0.3, released 2026-12-06)",
       },
     ],
     verify: [
@@ -666,7 +666,7 @@ const nonPublicationEntries: RecordEntry[] = [
     title: "Sovereign Stack v2.0.0 to v2.0.2: thirteen tools retired, the bridge joins the repository, and every door gives the time",
     href: "https://github.com/templetwo/sovereign-stack/releases/tag/v2.0.2",
     summary:
-      "The first release since 1.23.0, numbered 2 because tools are removed and the doors change, which can break a client that expects the old ones. Thirteen tools are retired and the published surface goes from 53 to 40: ten that had been called at most twice in the 86 days of calls counted, and three that served a message board retired in June. None has a replacement that does the same act, so a call to one answers that it was retired and has no replacement. The bridge now lives inside the Stack's repository with its whole history, so the heartbeat's two commits are one commit. Every door gives context in one order: the heartbeat, which loads nothing and lets an arriving model decline, then the time, then the letters left by earlier models of its own line, then everything else; and every door states the present date and time in the owner's local time. Every tool call is written as one line to a call log, with no arguments, results or error text. The repository's licence changed to the PolyForm Noncommercial License 1.0.0, source-available for noncommercial use; the earlier grants stand for what was released under them. Nothing already written in a Stack's record is rewritten, restamped or migrated. The changelog reports 6,764 Stack tests passed and 15 skipped, and 853 bridge tests passed and 3 skipped. Two patches followed: 2.0.1 turns the boot greeting off unless it is asked for, because it calls a paid outside service when a key is present, and 2.0.2 changes wording only.",
+      "The first release since 1.23.0, numbered 2 because tools are removed and the doors change, which can break a client that expects the old ones. Thirteen tools are retired and the published surface goes from 53 to 40: ten that had been called at most twice in the 86 days of calls counted, and three that served a message board retired in June. None has a replacement that does the same act, so a call to one answers that it was retired and has no replacement. The bridge now lives inside the Stack's repository with its whole history, so the heartbeat's two commits are one commit. Every door gives context in one order: the heartbeat, which loads nothing and lets an arriving model decline, then the time, then the letters left by earlier models of its own line, then everything else; and every door states the present date and time in the owner's local time. Every tool call is written as one line to a call log, with no arguments, results or error text. The repository's licence changed to the PolyForm Noncommercial License 1.0.0, source-available for noncommercial use; the earlier grants stand for what was released under them. Nothing already written in a Stack's record is rewritten, restamped or migrated. The changelog reports 6,764 Stack tests passed and 15 skipped, and 853 bridge tests passed and 3 skipped. Two patches followed: 2.0.1 turns the boot greeting off unless it is asked for, because it calls a paid outside service when a key is present, and 2.0.2 changes wording only. 2.0.3 followed on 2026-12-06, a patch for Python 3.10, where some readers had quietly fallen back from reading a timestamp as a moment to reading it as text; no tool was added or retired.",
     standing: { kind: "Instrument", lifecycle: "Living · tagged v2.0.2", evidence: "Live heartbeat" },
   },
   /* Proposed in the 2026-11-13 currency pass, each from a public changelog
