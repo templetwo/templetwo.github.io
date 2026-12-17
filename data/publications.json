@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "doi": "10.5281/zenodo.25327232",
+      "headline": "Sovereign Stack: What Reaches the Next Reader. Methods for checking whether a person's correction, and their own clarification, carry across AI sessions",
+      "title": "Sovereign Stack: What Reaches the Next Reader",
+      "venue": "Zenodo",
+      "date": "2026-12-17",
+      "blurb": "By Anthony J. Vasquez Sr. and Claude Fable 5.2, as the paper's title page names them. The Zenodo record lists the human author alone, because Zenodo's policy does not allow an AI tool in a record's creator or contributor fields. Working paper, version 1.0, not peer reviewed. The paper asks one question: when something has already been learned together, what reaches the next intelligence that arrives? It tests one part of that question on an invented record in the public release, Sovereign Stack 2.1.0. Following every formal correction stopped at the correction. A later clarification, written as the person's, cited the correction and was not on that path, though a search could still return it. Read at a later moment, one search with one cutoff date returned something different. And an entry's identifier covers its timestamp, domain label and content, not its supporting evidence. These behaviors are the release working as designed. None is reported as a fault, and the paper makes no claim about time saved. A private pilot read of the first author's own record is reported in counts only. The paper ends with a proposal, which is not a preregistration, for a study of whether the next assistant acted on the answer and whether the person had less work.",
+      "evidence": "Working paper, not peer reviewed",
+      "license": "CC-BY-4.0",
+      "license_note": "The Zenodo deposit is CC BY 4.0, except code taken from the Sovereign Stack release, which keeps that release's licence, PolyForm Noncommercial 1.0.0"
+    },
+    {
       "doi": "10.5281/zenodo.21797326",
       "headline": "ECS v1 Preregistration: Executable Constraint Surfaces for Code Generation on Edge Hardware",
       "title": "Executable Constraint Surfaces (ECS v1 Preregistration)",

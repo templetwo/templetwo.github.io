@@ -179,7 +179,7 @@ export const instruments: Instrument[] = [
       "A long-term record that one person keeps, on their own Mac, that the AI models they work with can arrive at, read and write to.",
     standing: {
       kind: "Instrument",
-      lifecycle: "Living · v2.0.3",
+      lifecycle: "Living · v2.1.0",
       evidence: "In use, self-verifying",
     },
     signal: "40 MCP tools · derived sha256 claim identity",
@@ -196,14 +196,14 @@ export const instruments: Instrument[] = [
         label: "MCP tools",
         value: "40",
         scope:
-          "Tools exposed by the running stack, read from /api/heartbeat. 48 were retired on 2026-09-06; a retired name now returns an error naming its replacement, or naming what was lost where no replacement preserved the effect; `descend` was added 2026-10-08, 52 became 53; 13 more were retired on 2026-12-02 in v2.0.0, 53 became 40 (CHANGELOG 2.0.0)",
-        asOf: "v2.0.3 (tag v2.0.3, released 2026-12-06)",
+          "Tools exposed by the running stack, read from /api/heartbeat. 48 were retired on 2026-09-06; a retired name now returns an error naming its replacement, or naming what was lost where no replacement preserved the effect; `descend` was added 2026-10-08, 52 became 53; 13 more were retired on 2026-12-02 in v2.0.0, 53 became 40 (CHANGELOG 2.0.0); 2.1.0 added and retired none (CHANGELOG 2.1.0)",
+        asOf: "v2.1.0 (tag v2.1.0, released 2026-12-16)",
       },
       {
         label: "Claim identity",
         value: "sha256, derived",
         scope: "Every chronicle claim; identity is a function of content",
-        asOf: "v2.0.3 (tag v2.0.3, released 2026-12-06)",
+        asOf: "v2.1.0 (tag v2.1.0, released 2026-12-16)",
       },
     ],
     verify: [
@@ -211,6 +211,8 @@ export const instruments: Instrument[] = [
       { label: "Public chronicle mirror", href: "https://github.com/templetwo/sovereign-stack-chronicle" },
       { label: "Live heartbeat", href: "https://stack.templetwo.com/api/heartbeat" },
       { label: "External availability witness", href: "https://github.com/templetwo/sovereign-stack/actions/workflows/availability-witness.yml" },
+      { label: "Paper: What Reaches the Next Reader", href: "https://doi.org/10.5281/zenodo.25327232" },
+      { label: "Wiki", href: "https://github.com/templetwo/sovereign-stack/wiki" },
     ],
 
     wonderToReceipt: {
@@ -658,6 +660,18 @@ export type RecordEntry = {
 
 /** Entries the record holds that are not publications — corrections, releases, limits. */
 const nonPublicationEntries: RecordEntry[] = [
+  /* Added in the 2026-12-17 currency pass, from the Stack's CHANGELOG (2.1.0),
+     its README, its GitHub release v2.1.0 and its wiki's home page. The paper
+     published the same day is in the publications list, not here. */
+  {
+    date: "2026-12-17",
+    kind: "Release",
+    title: "Sovereign Stack v2.1.0 is public, and the repository has a wiki",
+    href: "https://github.com/templetwo/sovereign-stack/releases/tag/v2.1.0",
+    summary:
+      "GitHub release v2.1.0 was published on 16 December 2026. It is a feature release: two new doors for outside models, one for Gemini and a read-only one for LM Studio; a second layout for the operations console; and a fix to how protected records are matched in text, so that a record whose line breaks a renderer had turned into spaces is still recognised. No tool is added or retired, so the published surface stays at 40 tools, and nothing already written in a Stack's record is touched. The repository now has a wiki, which opens with what the Stack is, names 2.1.0 as the current release, and points to the working paper published on 17 December 2026.",
+    standing: { kind: "Instrument", lifecycle: "Living · tagged v2.1.0", evidence: "Public release on GitHub" },
+  },
   /* Added in the 2026-12-06 currency pass, from the Stack's CHANGELOG and its
      v2.0.2 release on GitHub. */
   {
