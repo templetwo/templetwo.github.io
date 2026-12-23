@@ -25,12 +25,14 @@ npm run build        # verify → prerender → postbuild
 npm run preview      # serve the built output
 ```
 
-`npm run build` runs three things in order:
+`npm run build` runs four things in order:
 
 1. `verify:publications` — fails if the generated files have drifted from
    `data/publications.json`
-2. `vite build` — prerenders every route to HTML
-3. `scripts/postbuild.mjs` — sitemap, redirect stubs, `_redirects`, `.nojekyll`, `CNAME`
+2. `verify:contact` — fails if the contact endpoint is missing, a placeholder, or
+   a hostname that does not exist
+3. `vite build` — prerenders every route to HTML
+4. `scripts/postbuild.mjs` — sitemap, redirect stubs, `_redirects`, `.nojekyll`, `CNAME`
 
 ## Structure
 
@@ -64,8 +66,9 @@ forget to run it.
 
 Three optional fields are copied from the deposit's own metadata and never
 invented: `authors` (the archive's creators list, verbatim, only when it names
-more than one); `license` (an SPDX id: `CC-BY-4.0`, `Apache-2.0`, `MIT`), which
-is **the archive deposit's license id** (Zenodo `metadata.license.id`, the OSF
+more than one); `license` (an SPDX id: `CC-BY-4.0`, `CC-BY-NC-ND-4.0`,
+`Apache-2.0`, `MIT`), which is **the archive deposit's license id**
+(Zenodo `metadata.license.id`, the OSF
 node's license), not the license of a repository or text the deposit points
 at; and `license_note`, used only where those differ, stating both side by
 side (Where It Lands: the Zenodo deposit is CC BY 4.0, the repository text

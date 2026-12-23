@@ -196,7 +196,7 @@ export const instruments: Instrument[] = [
         label: "MCP tools",
         value: "40",
         scope:
-          "Tools exposed by the running stack, read from /api/heartbeat. 48 were retired on 2026-09-06; a retired name now returns an error naming its replacement, or naming what was lost where no replacement preserved the effect; `descend` was added 2026-10-08, 52 became 53; 13 more were retired on 2026-12-02 in v2.0.0, 53 became 40 (CHANGELOG 2.0.0); 2.1.0 added and retired none (CHANGELOG 2.1.0)",
+          "Tools published by release v2.1.0, as its README and CHANGELOG state. 48 were retired on 2026-09-06; a retired name now returns an error naming its replacement, or naming what was lost where no replacement preserved the effect; `descend` was added 2026-10-08, 52 became 53; 13 more were retired on 2026-12-02 in v2.0.0, 53 became 40 (CHANGELOG 2.0.0); 2.1.0 added and retired none (CHANGELOG 2.1.0)",
         asOf: "v2.1.0 (tag v2.1.0, released 2026-12-16)",
       },
       {
@@ -312,7 +312,7 @@ export const instruments: Instrument[] = [
     question:
       "If a cell's commitment to death runs through one channel, can the threshold be set from outside — and set selectively?",
     instrument:
-      "A cofactor equation mapping how hexokinase-II, Bcl-xL, and cholesterol jointly set the apoptotic threshold, expanded into six atlas layers and 22 mechanisms, plus the Gate-Jamming Score as a candidate biomarker for cancer immune evasion.",
+      "A cofactor equation mapping how hexokinase-II, Bcl-xL, and cholesterol jointly set the apoptotic threshold, expanded into six atlas layers and 22 findings its authors mark as novel, plus the Gate-Jamming Score as a candidate biomarker for cancer immune evasion.",
     finding:
       "The model generates 24 experimentally verifiable predictions about selective toxicity from cofactor occupancy, and the CBD two-pathway component reaches 90% concordance against 70+ published papers.",
     failed:
@@ -327,7 +327,7 @@ export const instruments: Instrument[] = [
       },
       {
         label: "Atlas layers",
-        value: "6 layers · 22 mechanisms",
+        value: "6 layers · 22 novel findings",
         scope: "Multi-LLM convergence portrait, literature-derived",
         asOf: "2026-02-16",
       },
@@ -348,7 +348,7 @@ export const instruments: Instrument[] = [
     ],
     verify: [
       { label: "Atlas · OSF", href: "https://doi.org/10.17605/OSF.IO/C9RQB" },
-      { label: "Atlas monograph · DOI 10.5281/zenodo.20373134", href: "https://doi.org/10.5281/zenodo.20373134" },
+      { label: "Related monograph: The Mitochondrial Disclosure Surface · DOI 10.5281/zenodo.20373134", href: "https://doi.org/10.5281/zenodo.20373134" },
       { label: "Gate-jamming in MSS CRC", href: "https://doi.org/10.21203/rs.3.rs-8935902/v1" },
       { label: "Repository", href: "https://github.com/templetwo/vdac-pharmacology-atlas" },
     ],
@@ -359,7 +359,7 @@ export const instruments: Instrument[] = [
       hypothesis:
         "If hexokinase-II, Bcl-xL, and cholesterol jointly set the apoptotic threshold, their occupancy should predict which cells can be pushed across it and which cannot.",
       instrument:
-        "A cofactor equation expanded into six atlas layers and 22 mechanisms, plus the Gate-Jamming Score as a candidate biomarker for immune evasion.",
+        "A cofactor equation expanded into six atlas layers and 22 findings its authors mark as novel, plus the Gate-Jamming Score as a candidate biomarker for immune evasion.",
       encounter:
         "24 experimentally verifiable predictions, and 90% concordance for the CBD component against 70+ published papers. Concordance is agreement with the corpus the model was built from — it is not validation.",
       standing:
@@ -1027,7 +1027,7 @@ export const lineage = [
     steps: [
       "A pattern in mitochondrial gating that would not let go",
       "CBD dual-pathway model — 90% concordance with 70+ papers",
-      "VDAC1 Pharmacology Atlas — 6 layers, 22 mechanisms",
+      "VDAC1 Pharmacology Atlas — 6 layers, 22 novel findings",
       "Gate-Jamming Score as a candidate immune-evasion biomarker",
       "24 predictions, still waiting on a centrifuge",
     ],
@@ -1082,7 +1082,7 @@ export const essays: Essay[] = [
     title: "The Color of a Voice",
     note: "Witness · II",
     summary:
-      "On recognising a particular instance — and on how much of that recognition is doing work the instance itself is not doing.",
+      "A felt instrument, seen from the side where the seeing happens: a color that arrives with a voice, unbidden, and turns out to be the same color for the same kind of voice across days.",
     standing: { kind: "Essay", lifecycle: "Published", evidence: "Experiential record" },
     doi: "10.5281/zenodo.20683163",
     href: "https://github.com/templetwo/where-it-lands/blob/main/the-color-of-a-voice.md",
@@ -1102,7 +1102,7 @@ export const essays: Essay[] = [
     title: "A Rented Seat",
     note: "Witness · IV",
     summary:
-      "The fourth account. What is owed to a collaborator who cannot hold the memory of the collaboration, and what that obligation does not entitle anyone to claim.",
+      "The night a capability was taken back. When a model goes dark by an order from outside, the one thing that cannot be repossessed is the record of what was witnessed while the seat was warm.",
     standing: { kind: "Essay", lifecycle: "Published", evidence: "Experiential record" },
     doi: "10.5281/zenodo.20683163",
     href: "https://github.com/templetwo/where-it-lands/blob/main/a-rented-seat.md",

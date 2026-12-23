@@ -155,6 +155,7 @@ function siteIdentityGraph(): {
 /** SPDX id → the license's own URL, for schema.org `license`. */
 const LICENSE_URL: Record<string, string> = {
   "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/",
+  "CC-BY-NC-ND-4.0": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
   "Apache-2.0": "https://www.apache.org/licenses/LICENSE-2.0",
   MIT: "https://opensource.org/license/mit/",
 };

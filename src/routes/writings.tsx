@@ -60,7 +60,8 @@ function WritingsPage() {
           The first four accounts are archived in a single Zenodo deposit and
           carry the same DOI; the fifth, sixth and seventh are published in the
           series repository — the fifth in its chronicle-sealed bytes, the sixth
-          in the author's committed bytes, all three hash-verifiable there.
+          and seventh each with a dated same-day correction appended, all three
+          hash-verifiable there.
         </p>
         <ul className="mt-10 divide-y divide-border border-y border-border">
           {essays.map((e) => (

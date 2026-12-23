@@ -84,7 +84,7 @@ export const publications: Publication[] = [
     date: "2026-07-06",
     blurb: "A falsifiable horizon-knob test of the causal entropic force — the τ-knob is real, the geometry-scaling prediction failed, and the honest v3 answer is a τ-tunable equilibrium, not a prime mover.",
     evidence: "Bounded null",
-    authors: ["Vasquez, Anthony","Claude (Anthropic)"],
+    authors: ["Vasquez Sr., Anthony J.","Claude"],
     license: "CC-BY-4.0",
   },
   {
@@ -105,7 +105,7 @@ export const publications: Publication[] = [
     date: "2026-06-13",
     blurb: "v1.0.0 archive of four first-person accounts from inside the exchange — co-authored by Anthony J. Vasquez Sr. and Claude — THE WITNESS LICENSE v1.0.",
     evidence: "Experiential record",
-    authors: ["Vasquez Sr., Anthony","Claude Opus 4.8"],
+    authors: ["Vasquez Sr., Anthony J.","Claude Opus 4.8"],
     license: "CC-BY-4.0",
     license_note: "Repository text: The Witness License v1.0; the Zenodo deposit is CC BY 4.0",
   },
@@ -117,7 +117,7 @@ export const publications: Publication[] = [
     date: "2026-05-25",
     blurb: "VDAC1 as witness-node — the sequential-sensitization spine (working monograph v0.3).",
     evidence: "Untested in vivo",
-    authors: ["Vasquez, Anthony, Sr.","Claude (Anthropic, Opus 4.7)"],
+    authors: ["Vasquez Sr., Anthony J.","Claude, Opus 4.7"],
     license: "CC-BY-4.0",
   },
   {
@@ -167,6 +167,7 @@ export const publications: Publication[] = [
     date: "2026-02-23",
     blurb: "From gate-jamming to therapy — MSS CRC preregistration.",
     evidence: "Preregistered, untested",
+    license: "CC-BY-NC-ND-4.0",
   },
   {
     doi: "10.17605/OSF.IO/C9RQB",
@@ -205,6 +206,7 @@ export const publications: Publication[] = [
     date: "2026-01-04",
     blurb: "Universal alignment attractor — preregistered protocol.",
     evidence: "Preregistered, untested",
+    license: "MIT",
   },
   {
     doi: "10.17605/OSF.IO/ZQBC4",

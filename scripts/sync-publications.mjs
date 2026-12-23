@@ -27,7 +27,7 @@ const END = "<!-- AUTOGEN:PUBLICATIONS_LLMSTXT:END -->";
 const check = process.argv.includes("--check");
 
 /** SPDX identifiers seen on the deposits so far; extend when a new one is read. */
-const LICENSES = new Set(["CC-BY-4.0", "Apache-2.0", "MIT"]);
+const LICENSES = new Set(["CC-BY-4.0", "CC-BY-NC-ND-4.0", "Apache-2.0", "MIT"]);
 
 const raw = JSON.parse(await readFile(SOURCE, "utf8"));
 const pubs = raw.publications;
