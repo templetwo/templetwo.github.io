@@ -51,6 +51,13 @@ scripts/sync-publications.mjs
 scripts/postbuild.mjs
 ```
 
+## Adding a paper page
+
+`/papers/<slug>` hosts a paper in full, built to Google Scholar's inclusion
+rules. The DOI must already be in `data/publications.json`. Add an entry to
+`src/data/papers.ts` and put the deposit's own PDF, under 5 MB, at
+`public/papers/<slug>.pdf`. The build fails if Scholar would skip the page.
+
 ## Adding a publication
 
 Edit `data/publications.json`, then:

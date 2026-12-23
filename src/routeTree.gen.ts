@@ -17,6 +17,8 @@ import { Route as RecordRouteImport } from './routes/record'
 import { Route as WritingsRouteImport } from './routes/writings'
 import { Route as InstrumentsIndexRouteImport } from './routes/instruments.index'
 import { Route as InstrumentsSlugRouteImport } from './routes/instruments.$slug'
+import { Route as PapersIndexRouteImport } from './routes/papers.index'
+import { Route as PapersSlugRouteImport } from './routes/papers.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -58,6 +60,16 @@ const InstrumentsSlugRoute = InstrumentsSlugRouteImport.update({
   path: '/instruments/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PapersIndexRoute = PapersIndexRouteImport.update({
+  id: '/papers/',
+  path: '/papers/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PapersSlugRoute = PapersSlugRouteImport.update({
+  id: '/papers/$slug',
+  path: '/papers/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -67,7 +79,9 @@ export interface FileRoutesByFullPath {
   '/record': typeof RecordRoute
   '/writings': typeof WritingsRoute
   '/instruments/$slug': typeof InstrumentsSlugRoute
+  '/papers/$slug': typeof PapersSlugRoute
   '/instruments/': typeof InstrumentsIndexRoute
+  '/papers/': typeof PapersIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -77,7 +91,9 @@ export interface FileRoutesByTo {
   '/record': typeof RecordRoute
   '/writings': typeof WritingsRoute
   '/instruments/$slug': typeof InstrumentsSlugRoute
+  '/papers/$slug': typeof PapersSlugRoute
   '/instruments': typeof InstrumentsIndexRoute
+  '/papers': typeof PapersIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -88,7 +104,9 @@ export interface FileRoutesById {
   '/record': typeof RecordRoute
   '/writings': typeof WritingsRoute
   '/instruments/$slug': typeof InstrumentsSlugRoute
+  '/papers/$slug': typeof PapersSlugRoute
   '/instruments/': typeof InstrumentsIndexRoute
+  '/papers/': typeof PapersIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -100,7 +118,9 @@ export interface FileRouteTypes {
     | '/record'
     | '/writings'
     | '/instruments/$slug'
+    | '/papers/$slug'
     | '/instruments/'
+    | '/papers/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -110,7 +130,9 @@ export interface FileRouteTypes {
     | '/record'
     | '/writings'
     | '/instruments/$slug'
+    | '/papers/$slug'
     | '/instruments'
+    | '/papers'
   id:
     | '__root__'
     | '/'
@@ -120,7 +142,9 @@ export interface FileRouteTypes {
     | '/record'
     | '/writings'
     | '/instruments/$slug'
+    | '/papers/$slug'
     | '/instruments/'
+    | '/papers/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -131,7 +155,9 @@ export interface RootRouteChildren {
   RecordRoute: typeof RecordRoute
   WritingsRoute: typeof WritingsRoute
   InstrumentsSlugRoute: typeof InstrumentsSlugRoute
+  PapersSlugRoute: typeof PapersSlugRoute
   InstrumentsIndexRoute: typeof InstrumentsIndexRoute
+  PapersIndexRoute: typeof PapersIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -192,6 +218,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InstrumentsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/papers/': {
+      id: '/papers/'
+      path: '/papers'
+      fullPath: '/papers/'
+      preLoaderRoute: typeof PapersIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/papers/$slug': {
+      id: '/papers/$slug'
+      path: '/papers/$slug'
+      fullPath: '/papers/$slug'
+      preLoaderRoute: typeof PapersSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -203,7 +243,9 @@ const rootRouteChildren: RootRouteChildren = {
   RecordRoute: RecordRoute,
   WritingsRoute: WritingsRoute,
   InstrumentsSlugRoute: InstrumentsSlugRoute,
+  PapersSlugRoute: PapersSlugRoute,
   InstrumentsIndexRoute: InstrumentsIndexRoute,
+  PapersIndexRoute: PapersIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

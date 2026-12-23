@@ -84,6 +84,41 @@ for (const r of routes) {
 }
 console.log(`postbuild · wrote ${canonicalCopies} <route>.html copies so canonical URLs answer 200`);
 
+/*
+ * Google Scholar's rules for a paper page, checked on the built HTML.
+ *
+ * Scholar ignores a page that breaks one of these and reports nothing, so the
+ * build has to be the thing that notices: title, date and one tag per author
+ * in <head>; a PDF in the same directory as the canonical URL; under 5 MB.
+ */
+const paperRoutes = routes.filter((r) => r.startsWith("/papers/"));
+if (paperRoutes.length === 0) throw new Error("No paper pages were prerendered");
+for (const r of paperRoutes) {
+  const html = await readFile(join(OUT, ...r.slice(1).split("/")) + ".html", "utf8");
+  const head = html.slice(0, html.indexOf("</head>"));
+  const tags = (name) =>
+    [...head.matchAll(new RegExp(`<meta name="${name}" content="([^"]*)"`, "g"))].map((m) => m[1]);
+  const fail = (why) => {
+    throw new Error(`Google Scholar would skip ${r}: ${why}`);
+  };
+  if (tags("citation_title").length !== 1) fail("needs exactly one citation_title in <head>");
+  const byline = html.match(/<h1[^>]*>.*?<\/h1>.*?text-lg text-fg-soft">(.*?)<\/p>/s)?.[1];
+  if (!byline) fail("no visible byline found");
+  if (tags("citation_author").length !== byline.split(" and ").length) {
+    fail(`byline is "${byline}" but citation_author is ${JSON.stringify(tags("citation_author"))}`);
+  }
+  if (!/^\d{4}\/\d{2}\/\d{2}$/.test(tags("citation_publication_date")[0] ?? "")) {
+    fail("citation_publication_date must be YYYY/MM/DD");
+  }
+  if (tags("robots").some((v) => v.includes("noindex"))) fail("page is noindex");
+  const pdfUrl = tags("citation_pdf_url")[0];
+  if (pdfUrl !== `${ORIGIN}${r}.pdf`) fail(`citation_pdf_url is ${pdfUrl}, expected ${ORIGIN}${r}.pdf`);
+  const pdf = await readFile(join(OUT, ...r.slice(1).split("/")) + ".pdf").catch(() => fail("its PDF is missing"));
+  if (pdf.subarray(0, 5).toString() !== "%PDF-") fail("its PDF is not a PDF");
+  if (pdf.length >= 5_000_000) fail(`its PDF is ${pdf.length} bytes; the limit is 5 MB`);
+}
+console.log(`postbuild · ${paperRoutes.length} paper pages meet the Google Scholar rules`);
+
 /* ── sitemap ── */
 
 /*
@@ -98,6 +133,10 @@ const SHARED_SOURCES = ["src/data/content.ts"];
 function sourcesFor(route) {
   if (route === "/") return ["src/routes/index.tsx", "src/data/cocreation.ts", ...SHARED_SOURCES];
   if (route.startsWith("/instruments/")) return ["src/routes/instruments.$slug.tsx", ...SHARED_SOURCES];
+  if (route === "/papers" || route.startsWith("/papers/")) {
+    const file = route === "/papers" ? "papers.index.tsx" : "papers.$slug.tsx";
+    return [`src/routes/${file}`, "src/data/papers.ts"];
+  }
   const name = route.replace(/^\//, "");
   const extra =
     name === "record" ? ["data/publications.json"] : name === "co-creation" ? ["src/data/cocreation.ts"] : [];

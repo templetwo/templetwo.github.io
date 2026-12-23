@@ -8,6 +8,7 @@
  */
 
 import { site } from "@/data/content";
+import type { Paper } from "@/data/papers";
 import { publications } from "@/data/publications";
 
 const ORIGIN = site.origin;
@@ -207,6 +208,32 @@ function recordNode(): Record<string, unknown> {
       // Only when the deposit's license has been read; nothing is assumed.
       ...(p.license && LICENSE_URL[p.license] ? { license: LICENSE_URL[p.license] } : {}),
     })),
+  };
+}
+
+/** One hosted paper. Same DOI @id as its node on /record. */
+export function paperGraph(p: Paper) {
+  const doiUrl = `https://doi.org/${p.doi}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": doiUrl,
+    url: canonical(`/papers/${p.slug}`),
+    name: p.title,
+    headline: p.title,
+    abstract: p.abstract.join("\n\n"),
+    author: (p.citationAuthors ?? p.authors).map((name) =>
+      /vas?quez/i.test(name) ? { "@id": PERSON_ID } : { "@type": "Person", name },
+    ),
+    datePublished: p.date,
+    identifier: { "@type": "PropertyValue", propertyID: "DOI", value: p.doi },
+    sameAs: doiUrl,
+    encoding: {
+      "@type": "MediaObject",
+      contentUrl: absolute(p.pdf),
+      encodingFormat: "application/pdf",
+    },
+    ...(p.license && LICENSE_URL[p.license] ? { license: LICENSE_URL[p.license] } : {}),
   };
 }
 
