@@ -39,6 +39,14 @@ export function SiteFooter() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link
+                to="/papers"
+                className="text-sm text-fg-soft no-underline hover:text-ivory focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-wonder"
+              >
+                Papers
+              </Link>
+            </li>
           </ul>
         </div>
         <div>

@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero, Section, Eyebrow } from "@/components/temple/section";
 import {
   recordEntries,
@@ -95,6 +95,14 @@ function RecordPage() {
         lead="A public record of findings, corrections, and limits."
         tone="rigor"
       />
+      <Section className="pb-10 pt-0 sm:pb-10 sm:pt-0 md:pb-10 md:pt-0">
+        <Link
+          to="/papers"
+          className="font-sans text-sm text-rigor-bright no-underline hover:text-ivory"
+        >
+          Read the papers in full →
+        </Link>
+      </Section>
 
       <section className="border-y border-border bg-paper text-paper-ink">
         <Section>

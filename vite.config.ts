@@ -20,6 +20,11 @@ async function instrumentPaths(): Promise<string[]> {
   return instruments.map((i) => `/instruments/${i.slug}`);
 }
 
+async function paperPaths(): Promise<string[]> {
+  const { papers } = await import("./src/data/papers");
+  return papers.map((p) => `/papers/${p.slug}`);
+}
+
 export default defineConfig(async () => ({
   server: {
     host: "0.0.0.0",
@@ -34,6 +39,8 @@ export default defineConfig(async () => ({
       prerender: {
         enabled: true,
         crawlLinks: true,
+        // The PDFs are static files, not routes to render.
+        filter: ({ path }) => !path.endsWith(".pdf"),
         // Seed the crawler with everything not reachable by a static <a>.
         pages: [
           "/",
@@ -43,6 +50,8 @@ export default defineConfig(async () => ({
           "/writings",
           "/co-creation",
           "/about",
+          "/papers",
+          ...(await paperPaths()),
           ...(await instrumentPaths()),
         ].map((path) => ({ path })),
       },
