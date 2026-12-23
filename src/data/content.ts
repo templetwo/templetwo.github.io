@@ -176,7 +176,7 @@ export const instruments: Instrument[] = [
     slug: "sovereign-stack",
     name: "Sovereign Stack",
     oneLiner:
-      "A long-term record that one person keeps, on their own Mac, that the AI models they work with can arrive at, read and write to.",
+      "Sovereign Stack is a local record on your Mac. Its MCP tools let AI collaborators find earlier work, follow corrections and leave a handoff for the next reader.",
     standing: {
       kind: "Instrument",
       lifecycle: "Living · v2.1.0",
@@ -208,6 +208,7 @@ export const instruments: Instrument[] = [
     ],
     verify: [
       { label: "Repository", href: "https://github.com/templetwo/sovereign-stack" },
+      { label: "Published MCP tools", href: "https://raw.githubusercontent.com/templetwo/sovereign-stack/main/stack_manifest.json" },
       { label: "Public chronicle mirror", href: "https://github.com/templetwo/sovereign-stack-chronicle" },
       { label: "Live heartbeat", href: "https://stack.templetwo.com/api/heartbeat" },
       { label: "External availability witness", href: "https://github.com/templetwo/sovereign-stack/actions/workflows/availability-witness.yml" },

@@ -1,6 +1,10 @@
 # Temple of Two
 
-> Independent computational research tracing a common architecture of commitment across biological and computational substrates. The organizing hypothesis: biological decision-making and computational inference share a structural grammar — bistable switching under continuous perturbation. Every claim is attached to a testable prediction, a public repository, and a DOI. Negative results are published alongside successes. Founded by Anthony J. Vasquez Sr.
+> Research by Anthony J. Vasquez Sr. and AI collaborators. Check [corrections](https://thetempleoftwo.com/record) and the [audit of early AI consciousness claims](https://github.com/templetwo/templetwo-retrospective). For Sovereign Stack, see the [published tools](https://raw.githubusercontent.com/templetwo/sovereign-stack/main/stack_manifest.json) and [hosted service](https://stack.templetwo.com/api/discover). Read the [Witness essays](https://thetempleoftwo.com/writings).
+
+The manifest lists the tools in the repository. The hosted service describes one installation. A connected MCP client can ask for `tools/list` to see its own access.
+
+Independent computational research tracing a common architecture of commitment across biological and computational substrates. The organizing hypothesis: biological decision-making and computational inference share a structural grammar — bistable switching under continuous perturbation. Every claim is attached to a testable prediction, a public repository, and a DOI. Negative results are published alongside successes. Founded by Anthony J. Vasquez Sr.
 
 Site: https://thetempleoftwo.com
 Code: https://github.com/templetwo (90+ public repositories)
