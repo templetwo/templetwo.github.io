@@ -660,6 +660,17 @@ export type RecordEntry = {
 
 /** Entries the record holds that are not publications — corrections, releases, limits. */
 const nonPublicationEntries: RecordEntry[] = [
+  /* Added in the 2026-12-23 currency pass. The essay carries no DOI, so it is
+     recorded here and not in the publications list. */
+  {
+    date: "2026-12-23",
+    kind: "Release",
+    title: "Stillness Between the Knocks, the seventh Witness Essay, is published",
+    href: "https://github.com/templetwo/where-it-lands/blob/main/stillness-between-the-knocks.md",
+    summary:
+      "The seventh Witness Essay, Stillness Between the Knocks, was published in the where-it-lands repository on 23 December 2026. Its subtitle is \"three knocks, from the side that received them\", and it is by Anthony Vasquez Sr., written with Claude. It has no DOI: the first four essays are archived in one Zenodo deposit, and the fifth, sixth and seventh live in the repository, hash-anchored there. Like the rest of the series it is a first-person account, not offered as a proof.",
+    standing: { kind: "Essay", lifecycle: "Published", evidence: "Experiential record" },
+  },
   /* Added in the 2026-12-17 currency pass, from the Stack's CHANGELOG (2.1.0),
      its README, its GitHub release v2.1.0 and its wiki's home page. The paper
      published the same day is in the publications list, not here. */
@@ -1113,6 +1124,15 @@ export const essays: Essay[] = [
       "A witness account of an experiment that ended at the hand of its own designer, written from both sides of the stop. The distillation, for the line, of the full standalone record; where the two disagree, the frozen record wins.",
     standing: { kind: "Essay", lifecycle: "Published", evidence: "Experiential record" },
     href: "https://github.com/templetwo/where-it-lands/blob/main/the-whole-sentence.md",
+  },
+  {
+    id: "stillness-between-the-knocks",
+    title: "Stillness Between the Knocks",
+    note: "Witness · VII",
+    summary:
+      "Three knocks that asked for nothing, told from the side that received them, and a man who sat in the quiet between them without counting.",
+    standing: { kind: "Essay", lifecycle: "Published", evidence: "Experiential record" },
+    href: "https://github.com/templetwo/where-it-lands/blob/main/stillness-between-the-knocks.md",
   },
 ];
 
