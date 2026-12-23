@@ -223,7 +223,9 @@ export function paperGraph(p: Paper) {
     headline: p.title,
     abstract: p.abstract.join("\n\n"),
     author: (p.citationAuthors ?? p.authors).map((name) =>
-      /vas?quez/i.test(name) ? { "@id": PERSON_ID } : { "@type": "Person", name },
+      // A co-author that is not a person is named and left untyped: schema.org
+      // offers Person or Organization here, and neither would be true.
+      /vas?quez/i.test(name) ? { "@id": PERSON_ID } : { name },
     ),
     datePublished: p.date,
     identifier: { "@type": "PropertyValue", propertyID: "DOI", value: p.doi },
